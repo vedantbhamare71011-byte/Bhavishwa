@@ -1,0 +1,1095 @@
+{
+  "VENTURES": [
+    {
+      "id": "gas-plasma-synthesizer",
+      "aliases": [
+        "plasma",
+        "gas-plasma",
+        "plasma-synthesizer",
+        "plasma-reactor",
+        "reactor",
+        "graphene",
+        "gps"
+      ],
+      "fig": 1,
+      "name": "Gas Plasma Synthesizer",
+      "label": "Plasma reactor",
+      "kind": "Waste-to-nanomaterials reactor",
+      "status": "Launching",
+      "tone": "violet",
+      "frontiers": [
+        "nano",
+        "chem",
+        "climate"
+      ],
+      "tagline": "Waste in. Graphene out.",
+      "blurb": "A gas-plasma reactor that turns carbon-rich waste into graphene and nanoparticles.",
+      "summary": "A gas-plasma reactor designed to convert carbon-rich and mixed wastes into graphene and functional nanoparticles, turning disposal costs into advanced materials made in India.",
+      "hook": {
+        "fig": "~70%",
+        "text": "of India’s plastic waste is estimated to be mismanaged.",
+        "src": "SWITCH-Asia country profile, 2023 estimate"
+      },
+      "problem": "India generates millions of tonnes of plastic, agricultural and industrial waste every year, and much of it is landfilled or burned. Meanwhile, the high-grade graphene and nanomaterials that batteries, coatings and electronics depend on are largely imported.",
+      "steps": [
+        [
+          "Prepare",
+          "Wastes are sorted, dried and sized into a consistent feed."
+        ],
+        [
+          "Convert",
+          "A gas plasma breaks the feed down into simple molecular building blocks."
+        ],
+        [
+          "Form",
+          "Controlled cooling steers those building blocks into graphene and nanoparticles."
+        ],
+        [
+          "Collect",
+          "Products are separated from the gas stream, and off-gases are treated."
+        ],
+        [
+          "Qualify",
+          "Every batch is characterised and graded for its application."
+        ]
+      ],
+      "caps": [
+        "Multi-feedstock operation: plastics, crop residue, tyre-derived carbon and industrial residues",
+        "Tunable outputs: graphene, carbon nanomaterials, metal and metal-oxide nanoparticles",
+        "Modular, skid-mounted units that sit close to the waste source",
+        "Closed-loop off-gas handling",
+        "Batch characterisation and quality grading",
+        "Process data logging for scale-up"
+      ],
+      "audience": [
+        "Waste processors and recyclers",
+        "Municipal bodies",
+        "Battery, coatings and composites makers",
+        "EPR-obligated brands",
+        "Research laboratories"
+      ],
+      "offers": [
+        "Feedstock trials with your waste stream",
+        "Pilot installations",
+        "Offtake agreements for materials",
+        "Regional licensing and channel partnership"
+      ],
+      "cta": {
+        "label": "Propose a feedstock trial",
+        "interest": "pilot"
+      },
+      "key": [
+        [
+          10,
+          "Feed hopper"
+        ],
+        [
+          12,
+          "Plasma torch"
+        ],
+        [
+          14,
+          "Reaction chamber"
+        ],
+        [
+          16,
+          "Quench zone"
+        ],
+        [
+          18,
+          "Cyclone collector"
+        ],
+        [
+          20,
+          "Graphene product"
+        ],
+        [
+          22,
+          "Off-gas treatment"
+        ]
+      ]
+    },
+    {
+      "id": "terravigil",
+      "aliases": [
+        "terra-vigil",
+        "terravigil-ai"
+      ],
+      "fig": 2,
+      "name": "TerraVigil",
+      "label": "TerraVigil",
+      "kind": "AI satellite intelligence",
+      "status": "Pilots open",
+      "tone": "signal",
+      "frontiers": [
+        "space",
+        "ai",
+        "climate"
+      ],
+      "tagline": "See every millimetre of change, from orbit.",
+      "blurb": "Satellite radar, optical and atmospheric data fused with physics-constrained AI.",
+      "summary": "TerraVigil fuses satellite radar, optical and atmospheric data with physics-constrained AI to detect ground deformation, encroachment and emissions, delivered as weekly alerts and dashboards rather than raw imagery.",
+      "hook": {
+        "fig": "±15 mm",
+        "text": "InSAR agreement with terrestrial levelling surveys across industrial and mining corridors.",
+        "src": "TerraVigil validation"
+      },
+      "problem": "Pipelines, mines, industrial estates and cities change continuously: ground subsides, land is encroached and facilities leak methane. Field surveys catch these changes late and in patches, and raw satellite imagery needs specialists to interpret.",
+      "steps": [
+        [
+          "Acquire",
+          "Sentinel-1, 2 and 5P, ISRO and tasked commercial radar and high-resolution imagery."
+        ],
+        [
+          "Archive",
+          "Every satellite pass is stacked into a time-series data cube."
+        ],
+        [
+          "Process",
+          "InSAR and multispectral AI extract motion and change."
+        ],
+        [
+          "Fuse",
+          "Radar, optical and atmospheric signals are combined."
+        ],
+        [
+          "Correlate",
+          "Changes are matched to your plots and assets."
+        ],
+        [
+          "Score",
+          "Risk is scored with uncertainty bounds."
+        ],
+        [
+          "Deliver",
+          "Dashboards, alerts and an API, updated on every pass."
+        ]
+      ],
+      "caps": [
+        "InSAR deformation: millimetre-scale subsidence and creep from Sentinel-1 radar",
+        "Optical change detection: weekly encroachment and land-use change",
+        "Methane and GHG inversion: Sentinel-5P TROPOMI plume screening and emission-rate estimates",
+        "Multi-sensor fusion: radar sees through monsoon cloud, optical confirms change",
+        "Dashboards, email, SMS and webhook alerts, REST and OGC APIs",
+        "Cloud SaaS or air-gapped sovereign deployment"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Industrial estates",
+        "Mining",
+        "Urban infrastructure",
+        "Ports and coastal",
+        "Energy and renewables",
+        "Disaster response"
+      ],
+      "proof": [
+        [
+          "±15 mm",
+          "InSAR agreement with levelling surveys"
+        ],
+        [
+          "PRISM-Ω",
+          "Analytics engine live with automated Sentinel-1/2/5P ingestion"
+        ],
+        [
+          "Mexico City",
+          "Rapid-subsidence case study resolving sharp differential motion"
+        ],
+        [
+          "TRL 4–5",
+          "Technology readiness, with core multi-sensor analytics built in-house"
+        ]
+      ],
+      "audience": [
+        "Industrial estate authorities",
+        "Energy majors",
+        "Mining operators",
+        "Infrastructure owners",
+        "Disaster management agencies"
+      ],
+      "offers": [
+        "Paid pilots on your assets",
+        "API integration into GIS and ERP systems",
+        "Sovereign or air-gapped deployment",
+        "Regional and sector channel partnerships"
+      ],
+      "cta": {
+        "label": "Request a pilot",
+        "interest": "pilot"
+      },
+      "key": [
+        [
+          30,
+          "Satellite"
+        ],
+        [
+          32,
+          "Radar swath"
+        ],
+        [
+          34,
+          "Ground surface"
+        ],
+        [
+          36,
+          "Deformation profile"
+        ],
+        [
+          38,
+          "Pipeline asset"
+        ],
+        [
+          40,
+          "Alert"
+        ],
+        [
+          42,
+          "Dashboard"
+        ]
+      ]
+    },
+    {
+      "id": "crosscheck",
+      "aliases": [
+        "cross-check",
+        "crosscheck-app"
+      ],
+      "fig": 3,
+      "name": "Crosscheck",
+      "label": "Crosscheck",
+      "kind": "AI condition verification for rentals",
+      "status": "Launching",
+      "tone": "violet",
+      "frontiers": [
+        "ai"
+      ],
+      "tagline": "Rent with proof. Return with trust.",
+      "blurb": "Rent anything nearby, with AI-verified condition and instant deposit refunds.",
+      "summary": "A geolocation-based app for renting and borrowing everyday items. AI compares photos, video and sound captured before and after each rental, and refunds the deposit instantly when the item comes back as it left.",
+      "hook": {
+        "fig": "Instant",
+        "text": "deposit refunds when the AI match score clears the threshold, and a clear review path when it doesn’t.",
+        "src": "How Crosscheck works"
+      },
+      "problem": "Most things we own sit idle while a neighbour buys the same thing for a single job. Peer-to-peer rental stalls on trust: lenders fear damage they cannot prove, borrowers fear unfair deductions, and disputes come down to one person’s word against another’s.",
+      "steps": [
+        [
+          "Match",
+          "Borrowers find items from lenders nearby, matched by location."
+        ],
+        [
+          "Capture",
+          "Before handover, the app directs photos, video and operating sound from set angles and lighting."
+        ],
+        [
+          "Use",
+          "The borrower uses the item for the agreed period."
+        ],
+        [
+          "Recapture",
+          "At return, the borrower repeats the same directed capture."
+        ],
+        [
+          "Compare",
+          "AI compares both records frame by frame and by sound signature, producing a match score."
+        ],
+        [
+          "Settle",
+          "Above the threshold, the deposit is refunded instantly. Below it, the rental goes to review."
+        ]
+      ],
+      "caps": [
+        "Geolocation matching of lenders and borrowers",
+        "Directed capture of angles, lighting and operating states",
+        "Frame-by-frame image and video comparison",
+        "Sound frequency and amplitude analysis for machines",
+        "Match scoring against a configurable threshold, for example 99%",
+        "Lender live-consent override",
+        "Deposit handling and dispute resolution",
+        "Android, iOS and Windows"
+      ],
+      "audience": [
+        "People with idle items to lend",
+        "Rental and equipment-hire businesses",
+        "Housing societies and campuses",
+        "Tool libraries and makerspaces",
+        "Camera, event and sports rental shops"
+      ],
+      "offers": [
+        "City launch partnerships",
+        "Onboarding rental inventory",
+        "Payments and insurance partnerships",
+        "Licensing the verification engine to other marketplaces"
+      ],
+      "cta": {
+        "label": "Join the launch list",
+        "interest": "pilot"
+      },
+      "key": [
+        [
+          50,
+          "Lender device"
+        ],
+        [
+          52,
+          "Borrower device"
+        ],
+        [
+          54,
+          "Guided capture frame"
+        ],
+        [
+          56,
+          "Sound signature"
+        ],
+        [
+          58,
+          "Comparison engine"
+        ],
+        [
+          60,
+          "Match score"
+        ]
+      ]
+    },
+    {
+      "id": "a-mart",
+      "aliases": [
+        "amart",
+        "a-mart-in",
+        "agri-market",
+        "agri-marketplace",
+        "agrimart"
+      ],
+      "fig": 4,
+      "name": "A-Mart",
+      "label": "A-Mart",
+      "kind": "Agricultural e-marketplace",
+      "status": "Launching",
+      "tone": "violet",
+      "frontiers": [
+        "agri",
+        "ai"
+      ],
+      "tagline": "A fairer market for every farm.",
+      "blurb": "An AI marketplace in Indian languages, connecting farmers directly with buyers.",
+      "summary": "An AI-powered agricultural marketplace that connects farmers directly with buyers, inputs and services, in their own language.",
+      "hook": {
+        "fig": "₹1.53 lakh crore",
+        "text": "of food is lost after harvest in India every year.",
+        "src": "NABCONS study for the Ministry of Food Processing Industries, 2022"
+      },
+      "problem": "Farmers often sell through long chains of intermediaries, with little visibility of prices beyond the nearest market. Buyers struggle to source consistent quality directly, and language barriers keep many farmers out of digital markets altogether.",
+      "steps": [
+        [
+          "List",
+          "Farmers list produce by voice or text in their own language, with photos."
+        ],
+        [
+          "Price",
+          "AI suggests a fair price from market trends, quality and demand."
+        ],
+        [
+          "Match",
+          "Aggregated lots are matched with retailers, processors, exporters and institutions."
+        ],
+        [
+          "Deliver",
+          "Logistics partners collect and deliver, with quality checked at handover."
+        ],
+        [
+          "Pay",
+          "Payments settle digitally, building a record for credit and insurance."
+        ]
+      ],
+      "caps": [
+        "Voice and text interface in Indian languages",
+        "AI price discovery",
+        "Photo-based quality grading",
+        "Aggregation of small lots through farmer producer organisations",
+        "Marketplace for seeds, inputs, equipment hire and advisory",
+        "Logistics matching",
+        "Digital payments and transaction records"
+      ],
+      "audience": [
+        "Smallholder farmers",
+        "Farmer producer organisations",
+        "Retailers, processors and exporters",
+        "Agri-input suppliers",
+        "Logistics and cold-chain providers"
+      ],
+      "offers": [
+        "Regional channel partnerships",
+        "FPO onboarding programmes",
+        "Buyer integrations",
+        "Logistics and financial-services partnerships"
+      ],
+      "cta": {
+        "label": "Partner in your region",
+        "interest": "channel"
+      },
+      "key": [
+        [
+          70,
+          "Farm"
+        ],
+        [
+          72,
+          "Voice listing"
+        ],
+        [
+          74,
+          "Marketplace engine"
+        ],
+        [
+          76,
+          "Buyers"
+        ],
+        [
+          78,
+          "Logistics"
+        ],
+        [
+          80,
+          "Indian-language interface"
+        ]
+      ]
+    },
+    {
+      "id": "ikomai",
+      "aliases": [
+        "i-komai",
+        "komai",
+        "dihadi",
+        "daily-wage"
+      ],
+      "fig": 5,
+      "name": "iKomai",
+      "label": "iKomai",
+      "kind": "Area-wise daily-wage work platform",
+      "status": "Launching",
+      "tone": "violet",
+      "frontiers": [
+        "work",
+        "ai"
+      ],
+      "tagline": "Daily-wage work, matched area by area.",
+      "blurb": "Voice-first matching of daily-wage workers and nearby employers.",
+      "summary": "A voice-first platform that connects daily-wage workers (<span lang=\"hi\">दिहाड़ी मज़दूर</span>) with employers nearby, locality by locality, with rates shown upfront and a digital record of every day worked.",
+      "hook": {
+        "fig": "31.89 crore",
+        "text": "unorganised workers are registered on the e-Shram portal.",
+        "src": "Ministry of Labour & Employment, August 2026"
+      },
+      "problem": "Every morning, millions of workers gather at labour chowks hoping for a day’s work. Many go home without it. Those who find work often have no agreed rate, no record and no recourse, while employers struggle to find reliable hands at short notice.",
+      "steps": [
+        [
+          "Register",
+          "Workers sign up by voice in their language, listing skills and the areas they can reach."
+        ],
+        [
+          "Post",
+          "Employers post a job with location, skill, hours and a daily rate shown upfront."
+        ],
+        [
+          "Match",
+          "iKomai matches each job to available workers nearby, area by area."
+        ],
+        [
+          "Work",
+          "Check-in and check-out create an attendance record."
+        ],
+        [
+          "Get paid",
+          "Pay goes straight to the worker, and every day worked builds a verifiable work history."
+        ]
+      ],
+      "caps": [
+        "Area-wise job matching by locality",
+        "Voice-first, multilingual interface for basic smartphones",
+        "Skill profiles: masonry, painting, loading, farm work, housekeeping and more",
+        "Daily rates shown upfront",
+        "Verified employers and two-way ratings",
+        "Digital attendance and payment records",
+        "Safety features and a helpline",
+        "Work history that supports access to credit and welfare schemes"
+      ],
+      "audience": [
+        "Daily-wage workers",
+        "Contractors and small builders",
+        "Households",
+        "Farms, warehouses and MSMEs",
+        "NGOs and welfare bodies"
+      ],
+      "offers": [
+        "Area franchise and channel partnerships",
+        "Employer pilots",
+        "NGO and community partnerships",
+        "Payments partnerships"
+      ],
+      "cta": {
+        "label": "Launch iKomai in your area",
+        "interest": "channel"
+      },
+      "key": [
+        [
+          90,
+          "Locality grid"
+        ],
+        [
+          92,
+          "Job pin"
+        ],
+        [
+          94,
+          "Worker"
+        ],
+        [
+          96,
+          "Match radius"
+        ],
+        [
+          98,
+          "Job card"
+        ],
+        [
+          100,
+          "Pay record"
+        ]
+      ]
+    },
+    {
+      "id": "science-kits",
+      "aliases": [
+        "hands-on-science-kits",
+        "handsonsciencekits",
+        "hands-on-science",
+        "kits",
+        "stem-kits",
+        "science-kit"
+      ],
+      "fig": 6,
+      "name": "Hands-On Science Kits",
+      "label": "Science Kits",
+      "kind": "Experiential STEM learning",
+      "status": "Launching",
+      "tone": "violet",
+      "frontiers": [
+        "edu",
+        "nano",
+        "bio"
+      ],
+      "tagline": "Science you can hold.",
+      "blurb": "Curriculum-linked experiment kits designed by practising scientists.",
+      "summary": "Curriculum-linked experiment kits designed by practising scientists, so students learn science by doing it, with safe, low-cost materials and teacher guides in Indian languages.",
+      "hook": {
+        "fig": "57.6%",
+        "text": "of secondary schools in India have an integrated science lab.",
+        "src": "UDISE+ 2025–26"
+      },
+      "problem": "Most students meet science as text and diagrams. Many schools lack labs or equipment, and teachers have little time to prepare experiments. The National Education Policy 2020 calls for experiential learning, and classrooms need practical ways to deliver it.",
+      "steps": [
+        [
+          "Open",
+          "Each kit holds everything for a set of experiments, with safe, durable parts."
+        ],
+        [
+          "Explore",
+          "Students follow illustrated activity cards."
+        ],
+        [
+          "Explain",
+          "Teacher guides link each activity to the curriculum and the science behind it."
+        ],
+        [
+          "Extend",
+          "Open-ended challenges and project ideas carry learning further."
+        ]
+      ],
+      "capsTitle": "Kit themes",
+      "caps": [
+        "Nanoscience and materials",
+        "Microbiology and life science",
+        "Electricity and magnetism",
+        "Optics and light",
+        "Water-quality testing",
+        "Renewable energy",
+        "Chemistry in everyday life"
+      ],
+      "audience": [
+        "Schools and tinkering labs",
+        "CSR and NGO programmes",
+        "Teachers and teacher-training institutes",
+        "Parents and home learners"
+      ],
+      "offers": [
+        "District and regional distributorships",
+        "CSR bulk programmes",
+        "Teacher-training partnerships",
+        "Content, translation and manufacturing partnerships"
+      ],
+      "cta": {
+        "label": "Become a kit distributor",
+        "interest": "channel"
+      },
+      "key": [
+        [
+          110,
+          "Kit case"
+        ],
+        [
+          112,
+          "Glassware"
+        ],
+        [
+          114,
+          "Circuit module"
+        ],
+        [
+          116,
+          "Optics"
+        ],
+        [
+          118,
+          "Guide booklet"
+        ]
+      ]
+    },
+    {
+      "id": "water-recyclers",
+      "aliases": [
+        "water",
+        "water-recycler",
+        "waterrecyclers",
+        "water-recycling",
+        "recyclers"
+      ],
+      "fig": 7,
+      "name": "Water Recyclers",
+      "label": "Water Recyclers",
+      "kind": "Decentralised water reuse",
+      "status": "Launching",
+      "tone": "violet",
+      "frontiers": [
+        "water",
+        "climate"
+      ],
+      "tagline": "Every drop, twice.",
+      "blurb": "Compact systems that recycle water where it is used.",
+      "summary": "Compact, decentralised systems that treat greywater and wastewater on site, so homes, housing societies, institutions and industries can reuse water for flushing, gardening, cooling and construction.",
+      "hook": {
+        "fig": "72%",
+        "text": "of urban sewage goes untreated: 72,368 MLD generated, 20,235 MLD treated.",
+        "src": "CPCB National Inventory of Sewage Treatment Plants, 2021"
+      },
+      "problem": "India has about 17 to 18% of the world’s people but only around 4% of its freshwater. Cities truck water in while reusable water leaves buildings as sewage, and centralised treatment is slow to build and far from where water is used.",
+      "problemSrc": "Sources: Ministry of Jal Shakti, reply in the Rajya Sabha, July 2024; World Bank.",
+      "steps": [
+        [
+          "Collect",
+          "Greywater and wastewater are segregated at source."
+        ],
+        [
+          "Screen",
+          "Solids, grit and grease are removed."
+        ],
+        [
+          "Treat",
+          "Biological treatment breaks down the organic load."
+        ],
+        [
+          "Filter",
+          "Multi-stage filtration polishes the water."
+        ],
+        [
+          "Disinfect",
+          "Disinfection makes it safe for the intended reuse."
+        ],
+        [
+          "Reuse",
+          "Sensors check quality before water returns to use."
+        ]
+      ],
+      "caps": [
+        "Modular capacities, from homes to industries",
+        "Low energy use and a small footprint",
+        "Sensor-based quality monitoring",
+        "Remote alerts and maintenance scheduling",
+        "Designed for local manufacture and servicing",
+        "Treatment matched to each reuse"
+      ],
+      "audience": [
+        "Housing societies and builders",
+        "Hotels and hospitals",
+        "Schools and campuses",
+        "Factories and industrial estates",
+        "Municipal bodies"
+      ],
+      "offers": [
+        "Demonstration sites",
+        "Installer and dealer network",
+        "Manufacturing partnerships",
+        "Co-development for industrial effluent"
+      ],
+      "cta": {
+        "label": "Book a site assessment",
+        "interest": "pilot"
+      },
+      "key": [
+        [
+          130,
+          "Inlet"
+        ],
+        [
+          132,
+          "Screen chamber"
+        ],
+        [
+          134,
+          "Bioreactor"
+        ],
+        [
+          136,
+          "Filter bed"
+        ],
+        [
+          138,
+          "Disinfection"
+        ],
+        [
+          140,
+          "Storage and reuse"
+        ],
+        [
+          142,
+          "Quality sensor"
+        ]
+      ]
+    }
+  ],
+  "FRONTIERS": [
+    {
+      "id": "space",
+      "aliases": [
+        "space-tech",
+        "spacetech"
+      ],
+      "name": "Space Tech",
+      "label": "Space Tech",
+      "line": "Satellite intelligence that sees every millimetre of change.",
+      "caps": "InSAR deformation analytics, optical change detection, methane monitoring from orbit, sovereign Earth-observation platforms.",
+      "ventures": [
+        "terravigil"
+      ],
+      "stat": {
+        "fig": "±15 mm",
+        "text": "InSAR agreement with levelling surveys",
+        "src": "TerraVigil validation"
+      }
+    },
+    {
+      "id": "quantum",
+      "aliases": [
+        "quantum-tech",
+        "quantumtech"
+      ],
+      "name": "Quantum Tech",
+      "label": "Quantum Tech",
+      "line": "Quantum chemistry and simulation that design molecules before the lab.",
+      "caps": "Quantum-chemical modelling, simulation-led screening of catalysts and sorbents, quantum-ready algorithms.",
+      "ventures": [],
+      "stat": {
+        "fig": "₹6,003.65 crore",
+        "text": "National Quantum Mission, 2023–24 to 2030–31",
+        "src": "Union Cabinet, April 2023"
+      }
+    },
+    {
+      "id": "bio",
+      "aliases": [
+        "bio-tech",
+        "biotech",
+        "biotechnology"
+      ],
+      "name": "Bio Tech",
+      "label": "Bio Tech",
+      "line": "Engineering biology for health, farms and factories.",
+      "caps": "Genetic engineering tools, microbial strain development, biosensor circuits, bioprocess scale-up.",
+      "ventures": [],
+      "stat": {
+        "fig": "USD 300 bn",
+        "text": "bioeconomy target for 2030 under the BioE3 Policy",
+        "src": "Union Cabinet, August 2024"
+      }
+    },
+    {
+      "id": "agri",
+      "aliases": [
+        "agri-tech",
+        "agritech",
+        "agriculture"
+      ],
+      "name": "Agri Tech",
+      "label": "Agri Tech",
+      "line": "Fair markets and smarter decisions for every farm.",
+      "caps": "AI price discovery, Indian-language marketplaces, photo-based quality grading, input and logistics matching.",
+      "ventures": [
+        "a-mart"
+      ],
+      "stat": {
+        "fig": "₹1.53 lakh crore",
+        "text": "of food lost after harvest every year",
+        "src": "NABCONS for MoFPI, 2022"
+      }
+    },
+    {
+      "id": "chem",
+      "aliases": [
+        "chem-tech",
+        "chemtech",
+        "chemistry",
+        "carbon-capture"
+      ],
+      "name": "Chem Tech",
+      "label": "Chem Tech",
+      "line": "Chemistry that turns emissions and waste into products.",
+      "caps": "Carbon capture and conversion devices, catalysts and sorbents, plasma chemistry, green process design.",
+      "ventures": [
+        "gas-plasma-synthesizer"
+      ],
+      "stat": {
+        "fig": "750 Mtpa",
+        "text": "CO₂ capture India could reach by 2050",
+        "src": "NITI Aayog CCUS report, 2022"
+      }
+    },
+    {
+      "id": "nano",
+      "aliases": [
+        "nano-tech",
+        "nanotech",
+        "nanotechnology",
+        "materials"
+      ],
+      "name": "Nano Tech",
+      "label": "Nano Tech",
+      "line": "Graphene and nanoparticles, made from waste.",
+      "caps": "Plasma synthesis, nanomaterial characterisation, functional coatings and composites.",
+      "ventures": [
+        "gas-plasma-synthesizer",
+        "science-kits"
+      ],
+      "stat": {
+        "fig": "USD 3.58 bn",
+        "text": "projected global graphene market by 2030",
+        "src": "MarketsandMarkets projection, 2025"
+      }
+    },
+    {
+      "id": "semi",
+      "aliases": [
+        "semiconductor-tech",
+        "semi",
+        "chips-tech",
+        "semicon-tech"
+      ],
+      "name": "Semiconductor Tech",
+      "label": "Semiconductors",
+      "feature": true,
+      "line": "From sand to chip: ideas and IP to establish India’s chip industries.",
+      "caps": "High-purity silica, silicon and wafers, specialty gases and chemicals, chip design and IP cores, packaging and test.",
+      "ventures": [],
+      "link": {
+        "href": "#/semiconductors",
+        "text": "See the sand-to-chip roadmap"
+      },
+      "stat": {
+        "fig": "₹76,000 crore",
+        "text": "Semicon India programme for semiconductors and displays",
+        "src": "Union Cabinet, December 2021"
+      }
+    },
+    {
+      "id": "climate",
+      "aliases": [
+        "climate-tech",
+        "climatetech",
+        "cleantech",
+        "clean-tech"
+      ],
+      "name": "Climate Tech",
+      "label": "Climate Tech",
+      "line": "Capture carbon, close loops and watch emissions from orbit.",
+      "caps": "Carbon capture devices, waste-to-materials, methane monitoring, circular process design.",
+      "ventures": [
+        "gas-plasma-synthesizer",
+        "terravigil"
+      ],
+      "stat": {
+        "fig": "8–10 million",
+        "text": "full-time jobs CCUS could create in India by 2050",
+        "src": "NITI Aayog CCUS report, 2022"
+      }
+    },
+    {
+      "id": "water",
+      "aliases": [
+        "water-tech",
+        "watertech"
+      ],
+      "name": "Water Tech",
+      "label": "Water Tech",
+      "line": "Recycle every drop, right where it is used.",
+      "caps": "Decentralised treatment and reuse, sensor-based quality monitoring, low-energy process design.",
+      "ventures": [
+        "water-recyclers"
+      ],
+      "stat": {
+        "fig": "72%",
+        "text": "of urban sewage goes untreated",
+        "src": "CPCB, 2021"
+      }
+    },
+    {
+      "id": "ai",
+      "aliases": [
+        "ai-tech",
+        "trust-tech",
+        "ai-trust",
+        "artificial-intelligence"
+      ],
+      "name": "AI & Trust Tech",
+      "label": "AI & Trust",
+      "line": "AI that verifies, not just predicts.",
+      "caps": "Multimodal condition verification, physics-checked sensing AI, computer vision, edge deployment.",
+      "ventures": [
+        "crosscheck",
+        "terravigil"
+      ],
+      "stat": {
+        "fig": "111 of 111",
+        "text": "acceptance probes passed by the PRISM-Ω engine, release 0.3",
+        "src": "PRISM-Ω acceptance run"
+      }
+    },
+    {
+      "id": "health",
+      "aliases": [
+        "health-tech",
+        "healthtech",
+        "medtech",
+        "med-tech",
+        "bio-mems"
+      ],
+      "name": "Health Tech",
+      "label": "Health Tech",
+      "line": "Diagnostics and sensing on a chip.",
+      "caps": "Bio-MEMS and microfluidics, biosensors for rapid testing, food and environmental safety testing.",
+      "ventures": [],
+      "stat": null
+    },
+    {
+      "id": "edu",
+      "aliases": [
+        "ed-tech",
+        "edtech",
+        "education"
+      ],
+      "name": "Ed Tech",
+      "label": "Ed Tech",
+      "line": "Science that students can hold in their hands.",
+      "caps": "Experiential STEM kits, curriculum-mapped activities, teacher guides in Indian languages.",
+      "ventures": [
+        "science-kits"
+      ],
+      "stat": {
+        "fig": "57.6%",
+        "text": "of secondary schools have an integrated science lab",
+        "src": "UDISE+ 2025–26"
+      }
+    },
+    {
+      "id": "work",
+      "aliases": [
+        "work-tech",
+        "worktech",
+        "inclusive-tech"
+      ],
+      "name": "Work Tech",
+      "label": "Work Tech",
+      "line": "Dignified work, found close to home.",
+      "caps": "Voice-first multilingual platforms, area-wise matching, digital work records.",
+      "ventures": [
+        "ikomai"
+      ],
+      "stat": {
+        "fig": "31.89 crore",
+        "text": "unorganised workers on e-Shram",
+        "src": "Ministry of Labour & Employment, August 2026"
+      }
+    }
+  ],
+  "ESSAYS": [
+    {
+      "id": "imports",
+      "title": "Every import is a design brief",
+      "dek": "India’s import bill is also a list of problems worth solving.",
+      "body": [
+        "Walk through any Indian factory and you will find a small museum of imports: a sensor from one country, a membrane from another, a catalyst, a controller whose manual has never been translated. Each one is a quiet admission that the part was easier to buy than to build.",
+        "We read that museum differently. An imported component is a specification someone else has already validated. It tells us the performance a customer needs, the price they are willing to pay and the supply risk they live with. In other words, it is a design brief.",
+        "Indigenisation done well is not copying. It starts with understanding why a part works, then redesigning it around what India has in abundance: skilled engineers, local materials, frugal manufacturing and enormous domestic demand. Often the redesign is simpler, cheaper to service and better suited to heat, dust and monsoon humidity than the original.",
+        "It is also slow, unglamorous work that few companies can staff on their own. That is why we built Bhavishwa as a portfolio. Our team originates and validates the redesign, and a manufacturer, startup or MSME takes it to production under licence or co-development.",
+        "If your bill of materials has a line you would rather not import, send it to us. We will tell you honestly whether indigenising it makes technical and commercial sense, and if it does, how we would do it together."
+      ]
+    },
+    {
+      "id": "valley",
+      "title": "Crossing the valley between lab and market",
+      "dek": "India invents well and scales too rarely. The gap is a set of solvable problems.",
+      "body": [
+        "India does not lack ideas. Our laboratories, institutes and startups publish, prototype and file at a pace few countries can match. Yet too many of those ideas stop at the same place: after the lab has shown that something works, and before a customer has paid for it.",
+        "The Economic Survey 2025–26 describes this stall at the prototyping and piloting stage. Anyone who has tried to cross it knows why. Research grants rarely pay for pilot plants. Investors want revenue before they fund scale-up. Manufacturers want proof in their own conditions. And the people who invented the technology are often not the people who want to run a company.",
+        "A venture house exists to bridge exactly that gap. We validate technologies to the point where risks are visible and understood. We match each one with the builder best placed to carry it: a founder who wants a company, a manufacturer who wants a product line, an institution that wants its research used. And we stay in the room through pilots, standards and first customers.",
+        "National programmes are expanding the support available for this stage. What remains scarce is the connective tissue: people who speak both science and commerce, and who are willing to share the work and the risk.",
+        "That is the work we do. If you have a technology stuck in the valley, or the ambition to build on one, let’s talk."
+      ]
+    },
+    {
+      "id": "waste",
+      "title": "Waste is an unpriced raw material",
+      "dek": "Why we are building a plasma reactor that turns carbon-rich waste into graphene.",
+      "body": [
+        "Most of what we call waste is carbon, metal and minerals in the wrong place. Plastics, crop residue, tyre scrap and industrial residues contain the same elements that manufacturers pay a premium for when they arrive as refined materials, often imported.",
+        "The gap between the two is energy and process. Plasma is one of the most direct ways to close it: at plasma temperatures, complex waste breaks down into simple building blocks, and those building blocks can be steered to reassemble as high-value products such as graphene and functional nanoparticles.",
+        "That is the idea behind our Gas Plasma Synthesizer. We are designing it to accept varied feedstocks, to be modular enough to sit near where waste is generated, and to produce materials that battery, coatings, composites and electronics makers can actually qualify.",
+        "The economics matter as much as the chemistry. A waste stream that costs money to dispose of becomes a feedstock with a price. A material India imports becomes one it can make. Neither happens by accident. They need reliable process control, honest characterisation data and partners willing to pilot.",
+        "We are looking for those partners now: waste processors with consistent streams, manufacturers who need nanomaterials, and researchers who want to push what a plasma reactor can make."
+      ]
+    },
+    {
+      "id": "trust",
+      "title": "Trust is the missing layer of the sharing economy",
+      "dek": "Most things we own sit idle. Renting them fails on one question: will it come back as it left?",
+      "body": [
+        "A power drill is used for a few minutes in its lifetime. Cameras, tents, sound systems and tools spend most of their lives in cupboards, while someone a few streets away buys a new one for a single job.",
+        "Renting should fix this, and yet peer-to-peer rental has struggled. The reason is not logistics; it is trust. Lenders fear damage they cannot prove. Borrowers fear losing a deposit over a scratch that was already there. Every dispute becomes one person’s word against another’s.",
+        "Crosscheck replaces words with evidence. Before an item changes hands, the app guides the lender through a structured capture: specific angles, lighting and, for machines, the sound they make while running. At return, the borrower repeats the same capture. Our AI compares the two frame by frame and by sound signature, and produces a match score. Above the threshold, the deposit is refunded instantly. Below it, the case goes to review with the evidence already attached. And if the lender is happy, they can approve the return in person.",
+        "The result is a rental that feels as safe as buying, for both sides. That opens the door to neighbourhood rental at scale: more use from fewer things, extra income for owners and lower costs for borrowers.",
+        "We are now looking for launch partners: rental businesses, housing societies, campuses and cities that want to make sharing the default."
+      ]
+    }
+  ],
+  "TAGLINES": [
+    "Bharat for Vishwa.",
+    "From sand to chip.",
+    "Build what India imports. Own what you build.",
+    "Protect it. Share it. Grow it.",
+    "Proof before promise.",
+    "From orbit to atom to acre.",
+    "Don’t start from zero. Start from validated.",
+    "Turn expertise into enterprise.",
+    "Ideas in. Industries out.",
+    "Ideas are our assets. Indigenisation is our mandate.",
+    "Building the world ahead."
+  ]
+}
